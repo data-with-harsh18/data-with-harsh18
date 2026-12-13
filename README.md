@@ -12,9 +12,6 @@
 ![](https://streak-stats.demolab.com/?user=data-with-harsh18&theme=dark&hide_border=false)
 
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=data-with-harsh18&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=data-with-harsh18&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
