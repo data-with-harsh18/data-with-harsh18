@@ -16,18 +16,8 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=data-with-harsh18&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
 
-### 🏙️ 3D Contribution Skyline
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
-</div>
 
----
 
-### 🐍 Contribution Activity
-<div align="center">
-  <img src="../output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
 
 
