@@ -10,6 +10,7 @@
 
 # 🏆 Certifications:
 - **Overview of Geocomputation and Geo-web services** — *Indian Institute of Remote Sensing (IIRS), ISRO Dehradun* (Dec 2026) | Credential ID: `JWMtd0jOB0` ([Verify Certificate](https://iirs.gov.in))
+
 - **Blockchain Technology Certification** — *Bombay Stock Exchange Institute Ltd (BSE) & RUSA, Government of Gujarat* (Mar 2025) | Credential ID: `RUSA/KCG/BSE/2025/1264`
 
 
