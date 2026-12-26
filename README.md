@@ -26,6 +26,11 @@ LINK - https://drive.google.com/file/d/1ktiHwpbaQCcpCHM0WVi5MmCxjGt8VPzQ/view?us
 
 LINK - https://drive.google.com/file/d/1Ov_Rk6CErNUqh3iaLB5Exk8WiYleNrtP/view?usp=sharing
 
+- - **One Million Prompters — Prompt Engineering Certification** — *Dubai Future Foundation & Dubai Centre for Artificial Intelligence* (Dec 2026) | Generative AI, Prompt Engineering & AI Productivity Workflows
+
+LINK - https://drive.google.com/file/d/1573YJwzwh460sQ-_eTy421y6jt81gct4/view?usp=sharing
+
+
 # 📊 GitHub Stats:
 
 ![](https://streak-stats.demolab.com/?user=data-with-harsh18&theme=dark&hide_border=false)
