@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on SQL Data Analysis & Business Intelligence Projects (Built UAE Rental, Property & Car Market Dashboards)<br>👯 I'm looking to collaborate on Data Analytics, Business Intelligence & Machine Learning Projects<br>🤝 I'm looking for help with Big Data (PySpark) & Cloud Data Engineering<br>🌱 I'm currently learning Advanced SQL (SQL Server), Python (Scikit-learn), Power BI (DAX) & R<br>💬 Ask me about Python (Pandas/NumPy), Power BI, Advanced Excel (Power Query/VBA), SQL & Streamlit<br>⚡ Fun fact B.E. IT Graduate (10.00 SGPA in Sem 8) & Incoming MSc Data Analytics Candidate<br>
+🔭 I'm currently working on SQL Data Analysis & Business Intelligence Projects (Built UAE Rental, Property & Car Market Dashboards)<br>👯 I'm looking to collaborate on Data Analytics, Business Intelligence & Machine Learning Projects<br>🤝 I'm looking for help with Big Data (PySpark) & Cloud Data Engineering<br>🌱 I'm currently learning Advanced SQL (SQL Server), Python (Scikit-learn), Power BI (DAX) & R<br>💬 Ask me about Python (Pandas/NumPy), Power BI, Advanced Excel (Power Query/VBA), SQL & Streamlit<br>⚡ Fun fact B.E. IT Graduate (10.00 SPI in Sem 8) & Incoming MSc Data Analytics Candidate<br>
 
 
 ## 🌐 Socials:
